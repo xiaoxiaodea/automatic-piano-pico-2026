@@ -1,0 +1,193 @@
+{
+  "props": {
+    "Rockingchair_01": {
+      "glb": "props/rockingchair_01.glb",
+      "triangles_source": 11866,
+      "triangles": 6999,
+      "bytes": 562092,
+      "min": [
+        -0.35406404733657837,
+        0.1016392931342125,
+        -0.35447078943252563
+      ],
+      "max": [
+        0.35406404733657837,
+        1.0965677499771118,
+        0.47923752665519714
+      ],
+      "size": [
+        0.7081280946731567,
+        0.9949284568428993,
+        0.8337083160877228
+      ]
+    },
+    "WoodenTable_02": {
+      "glb": "props/woodentable_02.glb",
+      "triangles_source": 1514,
+      "triangles": 1514,
+      "bytes": 366604,
+      "min": [
+        -0.15033823251724243,
+        -3.6045939566520246e-08,
+        -0.15033824741840363
+      ],
+      "max": [
+        0.15033823251724243,
+        0.4176570177078247,
+        0.15033821761608124
+      ],
+      "size": [
+        0.30067646503448486,
+        0.4176570537537643,
+        0.30067646503448486
+      ]
+    },
+    "bar_chair_round_01": {
+      "glb": "props/bar_chair_round_01.glb",
+      "triangles_source": 14373,
+      "triangles": 6000,
+      "bytes": 812752,
+      "min": [
+        -0.2319333404302597,
+        2.8868282242910936e-05,
+        -0.2460683286190033
+      ],
+      "max": [
+        0.25761935114860535,
+        0.7516222596168518,
+        0.24502351880073547
+      ],
+      "size": [
+        0.48955269157886505,
+        0.7515933913346089,
+        0.49109184741973877
+      ]
+    },
+    "brass_candleholders": {
+      "glb": "props/brass_candleholders.glb",
+      "triangles_source": 41936,
+      "triangles": 8998,
+      "bytes": 2581488,
+      "min": [
+        -0.4487031400203705,
+        -0.0004652440547943115,
+        -0.18226955831050873
+      ],
+      "max": [
+        0.6042367219924927,
+        0.8347945213317871,
+        0.182412788271904
+      ],
+      "size": [
+        1.0529398620128632,
+        0.8352597653865814,
+        0.3646823465824127
+      ]
+    },
+    "vintage_oil_lamp": {
+      "glb": "props/vintage_oil_lamp.glb",
+      "triangles_source": 7208,
+      "triangles": 5997,
+      "bytes": 907172,
+      "min": [
+        -0.11000002920627594,
+        -1.822867901069003e-08,
+        -0.11000002175569534
+      ],
+      "max": [
+        0.10999996960163116,
+        0.8016371726989746,
+        0.10999996960163116
+      ],
+      "size": [
+        0.2199999988079071,
+        0.8016371909276536,
+        0.2199999913573265
+      ]
+    },
+    "wine_barrel_01": {
+      "glb": "props/wine_barrel_01.glb",
+      "triangles_source": 10820,
+      "triangles": 4997,
+      "bytes": 622492,
+      "min": [
+        -0.37109488248825073,
+        0.0006841719150543213,
+        -0.3710985779762268
+      ],
+      "max": [
+        0.3710978329181671,
+        0.8719475269317627,
+        0.38488179445266724
+      ],
+      "size": [
+        0.7421927154064178,
+        0.8712633550167084,
+        0.755980372428894
+      ]
+    },
+    "wine_bottles_01": {
+      "glb": "props/wine_bottles_01.glb",
+      "triangles_source": 28848,
+      "triangles": 7995,
+      "bytes": 1875256,
+      "min": [
+        -0.036032259464263916,
+        -6.013890742906369e-05,
+        -0.04022928699851036
+      ],
+      "max": [
+        0.6402818560600281,
+        0.331382155418396,
+        0.04028833284974098
+      ],
+      "size": [
+        0.676314115524292,
+        0.33144229432582506,
+        0.08051761984825134
+      ]
+    }
+  },
+  "surfaces": {
+    "brown_leather": [
+      "brown_leather_diffuse.jpg",
+      "brown_leather_rough.jpg",
+      "brown_leather_nor_gl.jpg"
+    ],
+    "dark_paneled_wood": [
+      "dark_paneled_wood_diffuse.jpg",
+      "dark_paneled_wood_rough.jpg",
+      "dark_paneled_wood_nor_gl.jpg"
+    ],
+    "old_wooden_floor_02": [
+      "old_wooden_floor_02_diffuse.jpg",
+      "old_wooden_floor_02_rough.jpg",
+      "old_wooden_floor_02_nor_gl.jpg"
+    ],
+    "roof_planks": [
+      "roof_planks_diffuse.jpg",
+      "roof_planks_rough.jpg",
+      "roof_planks_nor_gl.jpg"
+    ],
+    "rosewood_veneer1": [
+      "rosewood_veneer1_diffuse.jpg",
+      "rosewood_veneer1_rough.jpg",
+      "rosewood_veneer1_nor_gl.jpg"
+    ],
+    "wood_cabinet_worn_long": [
+      "wood_cabinet_worn_long_diffuse.jpg",
+      "wood_cabinet_worn_long_rough.jpg",
+      "wood_cabinet_worn_long_nor_gl.jpg"
+    ],
+    "wood_planks_dirt": [
+      "wood_planks_dirt_diffuse.jpg",
+      "wood_planks_dirt_rough.jpg",
+      "wood_planks_dirt_nor_gl.jpg"
+    ],
+    "wooden_panels": [
+      "wooden_panels_diffuse.jpg",
+      "wooden_panels_rough.jpg",
+      "wooden_panels_nor_gl.jpg"
+    ]
+  }
+}

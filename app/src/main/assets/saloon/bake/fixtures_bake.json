@@ -1,0 +1,39 @@
+{
+  "lighting": "diffuse-direct-indirect,glossy,ao",
+  "pageSize": 3072,
+  "samples": 384,
+  "aoSamples": 192,
+  "distance": 0.21,
+  "percentiles": {
+    "BRASS": [
+      0.00016,
+      0.00131,
+      0.03386
+    ],
+    "WALNUT": [
+      6e-05,
+      0.00041,
+      0.00579
+    ],
+    "CAST_GOLD": [
+      0.00043,
+      0.00321,
+      0.01869
+    ],
+    "IRON": [
+      8e-05,
+      0.00065,
+      0.00305
+    ],
+    "MIRROR": [
+      0.00021,
+      0.00318,
+      0.02356
+    ],
+    "CARD": [
+      0.0031,
+      0.02662,
+      0.14133
+    ]
+  }
+}

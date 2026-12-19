@@ -1,0 +1,14 @@
+{
+  "schema": "automatic-piano-sample-bank",
+  "version": 1,
+  "instrument": "FluidR3_GM Acoustic Grand Piano",
+  "license": "CC-BY-3.0",
+  "velocityLayers": [
+    {
+      "id": "fluidr3-single",
+      "velocityMin": 1,
+      "velocityMax": 127,
+      "assetPattern": "p{midi}.mp3"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "automatic-piano-performance",
+  "version": 1,
+  "title": "Invalid Test",
+  "duration": 1.0,
+  "notes": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "duration": 0.5,
+      "midi": 200,
+      "velocity": 96,
+      "hand": "right",
+      "finger": 1,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    }
+  ]
+}

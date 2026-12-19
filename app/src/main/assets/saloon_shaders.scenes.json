@@ -1,0 +1,282 @@
+{
+  "activeScenePath": "Sources/Scenes/Hi.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/Hi.usda",
+      "container": {
+        "appContainer": "WindowContainer",
+        "bounded": true,
+        "contentHost": "SpatialView",
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Plane",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": [
+          320,
+          250,
+          640
+        ],
+        "sizeMeters": [
+          0.25599998235702515,
+          0.19999998807907104,
+          0.5119999647140503
+        ],
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "SharedSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use WindowContainer with SpatialView for bounded planar spatial content."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Root",
+          "parentPath": "Root",
+          "path": "Root/Root",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/Root",
+          "path": "Root/Root/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "LightVolume",
+          "parentPath": "Root/Root/Materials",
+          "path": "Root/Root/Materials/LightVolume",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Root/Materials/LightVolume",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "MoonVolume",
+          "parentPath": "Root/Root/Materials",
+          "path": "Root/Root/Materials/MoonVolume",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Root/Materials/MoonVolume",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 4,
+      "guid": "e4da2c38-6c51-4422-bd11-2b3967652fe6",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "LightVolume",
+                  "path": "Root/Root/Materials/LightVolume",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "MoonVolume",
+                  "path": "Root/Root/Materials/MoonVolume",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Materials",
+              "path": "Root/Root/Materials",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Root",
+          "path": "Root/Root",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:hi:1b5a132b5a6277d6",
+      "name": "Hi",
+      "rootCount": 1,
+      "sourcePath": "Sources/Scenes/Hi.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/Hi"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "automatic-piano-performance",
+  "version": 1,
+  "title": "Overlap Test",
+  "duration": 2.0,
+  "notes": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "duration": 1.5,
+      "midi": 60,
+      "velocity": 90,
+      "hand": "left",
+      "finger": 1,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 1,
+      "start": 0.5,
+      "duration": 1.5,
+      "midi": 60,
+      "velocity": 110,
+      "hand": "right",
+      "finger": 1,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    }
+  ]
+}

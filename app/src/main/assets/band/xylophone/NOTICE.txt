@@ -1,0 +1,11 @@
+FluidR3_GM Xylophone
+
+Xylophone sound: FluidR3_GM SoundFont by Frank Wen and contributors.
+License: Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+Pre-rendered MP3 packaging:
+https://github.com/gleitz/midi-js-soundfonts
+
+Modification: Base64-encoded MP3 note data for MIDI notes 65..108 was extracted into individual
+Android asset files named x{midi}.mp3. The encoded audio was not altered.

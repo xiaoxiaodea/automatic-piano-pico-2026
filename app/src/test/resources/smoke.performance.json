@@ -1,0 +1,124 @@
+{
+  "schema": "automatic-piano-performance",
+  "version": 1,
+  "title": "Smoke Test",
+  "duration": 3.0,
+  "source": {
+    "file": "generated-test",
+    "sha256": "",
+    "timeUnit": "seconds",
+    "startMeasure": 1,
+    "measureCount": 1
+  },
+  "generator": {
+    "name": "test-fixture",
+    "version": "1.0.0",
+    "handSize": "M",
+    "depth": 0
+  },
+  "tempos": [
+    {
+      "beat": 0.0,
+      "bpm": 120.0,
+      "time": 0.0
+    }
+  ],
+  "notes": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "duration": 0.75,
+      "midi": 48,
+      "velocity": 80,
+      "hand": "left",
+      "finger": 5,
+      "measure": 1,
+      "staff": 1,
+      "cost": 0.0
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "duration": 0.75,
+      "midi": 60,
+      "velocity": 96,
+      "hand": "right",
+      "finger": 1,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 2,
+      "start": 0.0,
+      "duration": 0.75,
+      "midi": 64,
+      "velocity": 92,
+      "hand": "right",
+      "finger": 3,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 3,
+      "start": 0.0,
+      "duration": 0.75,
+      "midi": 67,
+      "velocity": 88,
+      "hand": "right",
+      "finger": 5,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 4,
+      "start": 1.0,
+      "duration": 0.4,
+      "midi": 60,
+      "velocity": 70,
+      "hand": "right",
+      "finger": 1,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 5,
+      "start": 1.5,
+      "duration": 0.4,
+      "midi": 62,
+      "velocity": 80,
+      "hand": "right",
+      "finger": 2,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 6,
+      "start": 2.0,
+      "duration": 0.4,
+      "midi": 64,
+      "velocity": 90,
+      "hand": "right",
+      "finger": 3,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    },
+    {
+      "id": 7,
+      "start": 2.5,
+      "duration": 0.4,
+      "midi": 65,
+      "velocity": 100,
+      "hand": "right",
+      "finger": 4,
+      "measure": 1,
+      "staff": 0,
+      "cost": 0.0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">自动钢琴</string>
+    <string name="player_load_example">加载示例</string>
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_stop">停止</string>
+    <string name="player_loop">循环播放</string>
+    <string name="player_speed">速度</string>
+    <string name="player_piano_loading">正在加载 88 键钢琴…</string>
+    <string name="player_piano_notice">FluidR3 原声大钢琴 · CC BY 3.0</string>
+    <string name="enter_exclusive_space">进入全空间</string>
+    <string name="exclusive_space_title">已进入全空间</string>
+    <string name="exclusive_space_description">当前舞台与周围环境相互隔离。</string>
+    <string name="exit_exclusive_space">返回共享空间</string>
+</resources>

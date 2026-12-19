@@ -1,0 +1,99 @@
+{
+  "schema": "automatic-piano-performance",
+  "version": 1,
+  "title": "Quiet Motion · Two-Hand Study",
+  "duration": 24.0,
+  "source": {
+    "file": "built-in-demo-arpeggio",
+    "sha256": "",
+    "timeUnit": "seconds",
+    "startMeasure": 1,
+    "measureCount": 12
+  },
+  "generator": {
+    "name": "automatic-piano-demo-suite",
+    "version": "1.0.0",
+    "handSize": "M",
+    "depth": 0
+  },
+  "tempos": [
+    {
+      "beat": 0.0,
+      "bpm": 120.0,
+      "time": 0.0
+    }
+  ],
+  "notes": [
+    {"id": 0, "start": 0.0, "duration": 1.7, "midi": 36, "velocity": 52, "hand": "left", "finger": 5, "measure": 1, "staff": 1, "cost": 0.0},
+    {"id": 1, "start": 0.0, "duration": 0.36, "midi": 60, "velocity": 64, "hand": "right", "finger": 1, "measure": 1, "staff": 0, "cost": 0.0},
+    {"id": 2, "start": 0.5, "duration": 0.36, "midi": 64, "velocity": 66, "hand": "right", "finger": 2, "measure": 1, "staff": 0, "cost": 0.0},
+    {"id": 3, "start": 1.0, "duration": 0.36, "midi": 67, "velocity": 68, "hand": "right", "finger": 3, "measure": 1, "staff": 0, "cost": 0.0},
+    {"id": 4, "start": 1.5, "duration": 0.36, "midi": 72, "velocity": 70, "hand": "right", "finger": 5, "measure": 1, "staff": 0, "cost": 0.0},
+
+    {"id": 5, "start": 2.0, "duration": 1.7, "midi": 33, "velocity": 50, "hand": "left", "finger": 5, "measure": 2, "staff": 1, "cost": 0.0},
+    {"id": 6, "start": 2.0, "duration": 0.36, "midi": 57, "velocity": 62, "hand": "right", "finger": 1, "measure": 2, "staff": 0, "cost": 0.0},
+    {"id": 7, "start": 2.5, "duration": 0.36, "midi": 60, "velocity": 64, "hand": "right", "finger": 2, "measure": 2, "staff": 0, "cost": 0.0},
+    {"id": 8, "start": 3.0, "duration": 0.36, "midi": 64, "velocity": 66, "hand": "right", "finger": 3, "measure": 2, "staff": 0, "cost": 0.0},
+    {"id": 9, "start": 3.5, "duration": 0.36, "midi": 69, "velocity": 68, "hand": "right", "finger": 5, "measure": 2, "staff": 0, "cost": 0.0},
+
+    {"id": 10, "start": 4.0, "duration": 1.7, "midi": 29, "velocity": 50, "hand": "left", "finger": 5, "measure": 3, "staff": 1, "cost": 0.0},
+    {"id": 11, "start": 4.0, "duration": 0.36, "midi": 53, "velocity": 62, "hand": "right", "finger": 1, "measure": 3, "staff": 0, "cost": 0.0},
+    {"id": 12, "start": 4.5, "duration": 0.36, "midi": 57, "velocity": 64, "hand": "right", "finger": 2, "measure": 3, "staff": 0, "cost": 0.0},
+    {"id": 13, "start": 5.0, "duration": 0.36, "midi": 60, "velocity": 66, "hand": "right", "finger": 3, "measure": 3, "staff": 0, "cost": 0.0},
+    {"id": 14, "start": 5.5, "duration": 0.36, "midi": 65, "velocity": 68, "hand": "right", "finger": 5, "measure": 3, "staff": 0, "cost": 0.0},
+
+    {"id": 15, "start": 6.0, "duration": 1.7, "midi": 31, "velocity": 52, "hand": "left", "finger": 5, "measure": 4, "staff": 1, "cost": 0.0},
+    {"id": 16, "start": 6.0, "duration": 0.36, "midi": 55, "velocity": 64, "hand": "right", "finger": 1, "measure": 4, "staff": 0, "cost": 0.0},
+    {"id": 17, "start": 6.5, "duration": 0.36, "midi": 59, "velocity": 66, "hand": "right", "finger": 2, "measure": 4, "staff": 0, "cost": 0.0},
+    {"id": 18, "start": 7.0, "duration": 0.36, "midi": 62, "velocity": 68, "hand": "right", "finger": 3, "measure": 4, "staff": 0, "cost": 0.0},
+    {"id": 19, "start": 7.5, "duration": 0.36, "midi": 67, "velocity": 70, "hand": "right", "finger": 5, "measure": 4, "staff": 0, "cost": 0.0},
+
+    {"id": 20, "start": 8.0, "duration": 1.7, "midi": 36, "velocity": 54, "hand": "left", "finger": 5, "measure": 5, "staff": 1, "cost": 0.0},
+    {"id": 21, "start": 8.0, "duration": 0.36, "midi": 64, "velocity": 66, "hand": "right", "finger": 1, "measure": 5, "staff": 0, "cost": 0.0},
+    {"id": 22, "start": 8.5, "duration": 0.36, "midi": 67, "velocity": 68, "hand": "right", "finger": 2, "measure": 5, "staff": 0, "cost": 0.0},
+    {"id": 23, "start": 9.0, "duration": 0.36, "midi": 72, "velocity": 70, "hand": "right", "finger": 3, "measure": 5, "staff": 0, "cost": 0.0},
+    {"id": 24, "start": 9.5, "duration": 0.36, "midi": 76, "velocity": 72, "hand": "right", "finger": 5, "measure": 5, "staff": 0, "cost": 0.0},
+
+    {"id": 25, "start": 10.0, "duration": 1.7, "midi": 33, "velocity": 52, "hand": "left", "finger": 5, "measure": 6, "staff": 1, "cost": 0.0},
+    {"id": 26, "start": 10.0, "duration": 0.36, "midi": 60, "velocity": 64, "hand": "right", "finger": 1, "measure": 6, "staff": 0, "cost": 0.0},
+    {"id": 27, "start": 10.5, "duration": 0.36, "midi": 64, "velocity": 66, "hand": "right", "finger": 2, "measure": 6, "staff": 0, "cost": 0.0},
+    {"id": 28, "start": 11.0, "duration": 0.36, "midi": 69, "velocity": 68, "hand": "right", "finger": 3, "measure": 6, "staff": 0, "cost": 0.0},
+    {"id": 29, "start": 11.5, "duration": 0.36, "midi": 72, "velocity": 70, "hand": "right", "finger": 5, "measure": 6, "staff": 0, "cost": 0.0},
+
+    {"id": 30, "start": 12.0, "duration": 1.7, "midi": 29, "velocity": 52, "hand": "left", "finger": 5, "measure": 7, "staff": 1, "cost": 0.0},
+    {"id": 31, "start": 12.0, "duration": 0.36, "midi": 57, "velocity": 64, "hand": "right", "finger": 1, "measure": 7, "staff": 0, "cost": 0.0},
+    {"id": 32, "start": 12.5, "duration": 0.36, "midi": 60, "velocity": 66, "hand": "right", "finger": 2, "measure": 7, "staff": 0, "cost": 0.0},
+    {"id": 33, "start": 13.0, "duration": 0.36, "midi": 65, "velocity": 68, "hand": "right", "finger": 3, "measure": 7, "staff": 0, "cost": 0.0},
+    {"id": 34, "start": 13.5, "duration": 0.36, "midi": 69, "velocity": 70, "hand": "right", "finger": 5, "measure": 7, "staff": 0, "cost": 0.0},
+
+    {"id": 35, "start": 14.0, "duration": 1.7, "midi": 31, "velocity": 54, "hand": "left", "finger": 5, "measure": 8, "staff": 1, "cost": 0.0},
+    {"id": 36, "start": 14.0, "duration": 0.36, "midi": 59, "velocity": 66, "hand": "right", "finger": 1, "measure": 8, "staff": 0, "cost": 0.0},
+    {"id": 37, "start": 14.5, "duration": 0.36, "midi": 62, "velocity": 68, "hand": "right", "finger": 2, "measure": 8, "staff": 0, "cost": 0.0},
+    {"id": 38, "start": 15.0, "duration": 0.36, "midi": 67, "velocity": 70, "hand": "right", "finger": 3, "measure": 8, "staff": 0, "cost": 0.0},
+    {"id": 39, "start": 15.5, "duration": 0.36, "midi": 71, "velocity": 72, "hand": "right", "finger": 5, "measure": 8, "staff": 0, "cost": 0.0},
+
+    {"id": 40, "start": 16.0, "duration": 1.7, "midi": 36, "velocity": 54, "hand": "left", "finger": 5, "measure": 9, "staff": 1, "cost": 0.0},
+    {"id": 41, "start": 16.0, "duration": 0.36, "midi": 72, "velocity": 72, "hand": "right", "finger": 5, "measure": 9, "staff": 0, "cost": 0.0},
+    {"id": 42, "start": 16.5, "duration": 0.36, "midi": 71, "velocity": 70, "hand": "right", "finger": 4, "measure": 9, "staff": 0, "cost": 0.0},
+    {"id": 43, "start": 17.0, "duration": 0.36, "midi": 69, "velocity": 68, "hand": "right", "finger": 3, "measure": 9, "staff": 0, "cost": 0.0},
+    {"id": 44, "start": 17.5, "duration": 0.36, "midi": 67, "velocity": 66, "hand": "right", "finger": 1, "measure": 9, "staff": 0, "cost": 0.0},
+
+    {"id": 45, "start": 18.0, "duration": 1.7, "midi": 33, "velocity": 52, "hand": "left", "finger": 5, "measure": 10, "staff": 1, "cost": 0.0},
+    {"id": 46, "start": 18.0, "duration": 0.36, "midi": 69, "velocity": 70, "hand": "right", "finger": 5, "measure": 10, "staff": 0, "cost": 0.0},
+    {"id": 47, "start": 18.5, "duration": 0.36, "midi": 67, "velocity": 68, "hand": "right", "finger": 4, "measure": 10, "staff": 0, "cost": 0.0},
+    {"id": 48, "start": 19.0, "duration": 0.36, "midi": 64, "velocity": 66, "hand": "right", "finger": 2, "measure": 10, "staff": 0, "cost": 0.0},
+    {"id": 49, "start": 19.5, "duration": 0.36, "midi": 60, "velocity": 64, "hand": "right", "finger": 1, "measure": 10, "staff": 0, "cost": 0.0},
+
+    {"id": 50, "start": 20.0, "duration": 1.7, "midi": 29, "velocity": 52, "hand": "left", "finger": 5, "measure": 11, "staff": 1, "cost": 0.0},
+    {"id": 51, "start": 20.0, "duration": 0.36, "midi": 65, "velocity": 64, "hand": "right", "finger": 1, "measure": 11, "staff": 0, "cost": 0.0},
+    {"id": 52, "start": 20.5, "duration": 0.36, "midi": 67, "velocity": 66, "hand": "right", "finger": 2, "measure": 11, "staff": 0, "cost": 0.0},
+    {"id": 53, "start": 21.0, "duration": 0.36, "midi": 69, "velocity": 68, "hand": "right", "finger": 3, "measure": 11, "staff": 0, "cost": 0.0},
+    {"id": 54, "start": 21.5, "duration": 0.36, "midi": 72, "velocity": 70, "hand": "right", "finger": 5, "measure": 11, "staff": 0, "cost": 0.0},
+
+    {"id": 55, "start": 22.0, "duration": 1.7, "midi": 31, "velocity": 54, "hand": "left", "finger": 5, "measure": 12, "staff": 1, "cost": 0.0},
+    {"id": 56, "start": 22.0, "duration": 0.36, "midi": 71, "velocity": 70, "hand": "right", "finger": 5, "measure": 12, "staff": 0, "cost": 0.0},
+    {"id": 57, "start": 22.5, "duration": 0.36, "midi": 69, "velocity": 68, "hand": "right", "finger": 4, "measure": 12, "staff": 0, "cost": 0.0},
+    {"id": 58, "start": 23.0, "duration": 0.36, "midi": 67, "velocity": 66, "hand": "right", "finger": 2, "measure": 12, "staff": 0, "cost": 0.0},
+    {"id": 59, "start": 23.5, "duration": 0.4, "midi": 72, "velocity": 72, "hand": "right", "finger": 5, "measure": 12, "staff": 0, "cost": 0.0}
+  ]
+}

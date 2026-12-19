@@ -1,0 +1,89 @@
+{
+  "lighting": "diffuse-direct-indirect",
+  "distance": 0.145,
+  "aoSamples": 208,
+  "samples": 320,
+  "percentiles": {
+    "piano": {
+      "ao": [
+        0.0,
+        0.1428,
+        0.9691
+      ],
+      "irradiance": [
+        0.0,
+        0.0001,
+        0.083
+      ]
+    },
+    "band": {
+      "ao": [
+        0.0,
+        0.7618,
+        1.0
+      ],
+      "irradiance": [
+        0.0,
+        0.002,
+        0.0504
+      ]
+    }
+  },
+  "probeSamples": 80,
+  "probes": [
+    {
+      "name": "room",
+      "position": [
+        0.0,
+        1.35,
+        -0.38
+      ],
+      "width": 1024
+    },
+    {
+      "name": "piano",
+      "position": [
+        0.0,
+        1.11,
+        -1.31
+      ],
+      "width": 512
+    },
+    {
+      "name": "drums",
+      "position": [
+        -1.6941804,
+        0.216,
+        -0.93372166
+      ],
+      "width": 512
+    },
+    {
+      "name": "xylo",
+      "position": [
+        1.5329309,
+        0.44822866,
+        -0.88050675
+      ],
+      "width": 512
+    },
+    {
+      "name": "percussion",
+      "position": [
+        -1.8619866,
+        1.08,
+        -1.2615154
+      ],
+      "width": 256
+    },
+    {
+      "name": "mallets",
+      "position": [
+        1.871131,
+        1.0500001,
+        -1.3153154
+      ],
+      "width": 256
+    }
+  ]
+}

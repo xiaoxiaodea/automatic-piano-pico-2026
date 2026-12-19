@@ -1,0 +1,145 @@
+{
+  "schema": "automatic-piano-performance",
+  "version": 2,
+  "title": "Phase 4 Pedal Acceptance",
+  "duration": 8.0,
+  "source": {
+    "file": "phase4_pedal.performance.json",
+    "sha256": null,
+    "timeUnit": "seconds",
+    "startMeasure": 1,
+    "measureCount": 2
+  },
+  "notes": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "duration": 1.0,
+      "midi": 48,
+      "velocity": 72,
+      "channel": 0,
+      "hand": "left",
+      "finger": 5,
+      "measure": 1,
+      "staff": 2,
+      "cost": 0.0
+    },
+    {
+      "id": 1,
+      "start": 0.0,
+      "duration": 1.0,
+      "midi": 60,
+      "velocity": 96,
+      "channel": 0,
+      "hand": "right",
+      "finger": 1,
+      "measure": 1,
+      "staff": 1,
+      "cost": 0.0
+    },
+    {
+      "id": 2,
+      "start": 1.5,
+      "duration": 1.0,
+      "midi": 52,
+      "velocity": 82,
+      "channel": 0,
+      "hand": "left",
+      "finger": 3,
+      "measure": 1,
+      "staff": 2,
+      "cost": 0.0
+    },
+    {
+      "id": 3,
+      "start": 1.5,
+      "duration": 1.0,
+      "midi": 64,
+      "velocity": 112,
+      "channel": 0,
+      "hand": "right",
+      "finger": 3,
+      "measure": 1,
+      "staff": 1,
+      "cost": 0.0
+    },
+    {
+      "id": 4,
+      "start": 4.0,
+      "duration": 1.25,
+      "midi": 55,
+      "velocity": 64,
+      "channel": 1,
+      "hand": "left",
+      "finger": 2,
+      "measure": 2,
+      "staff": 2,
+      "cost": 0.0
+    },
+    {
+      "id": 5,
+      "start": 4.0,
+      "duration": 1.25,
+      "midi": 67,
+      "velocity": 124,
+      "channel": 1,
+      "hand": "right",
+      "finger": 5,
+      "measure": 2,
+      "staff": 1,
+      "cost": 0.0
+    },
+    {
+      "id": 6,
+      "start": 5.75,
+      "duration": 1.0,
+      "midi": 59,
+      "velocity": 88,
+      "channel": 1,
+      "hand": "left",
+      "finger": 1,
+      "measure": 2,
+      "staff": 2,
+      "cost": 0.0
+    },
+    {
+      "id": 7,
+      "start": 5.75,
+      "duration": 1.0,
+      "midi": 71,
+      "velocity": 104,
+      "channel": 1,
+      "hand": "right",
+      "finger": 4,
+      "measure": 2,
+      "staff": 1,
+      "cost": 0.0
+    }
+  ],
+  "controls": [
+    {
+      "time": 0.5,
+      "type": "sustain",
+      "channel": 0,
+      "down": true
+    },
+    {
+      "time": 3.25,
+      "type": "sustain",
+      "channel": 0,
+      "down": false
+    },
+    {
+      "time": 4.5,
+      "type": "sustain",
+      "channel": 1,
+      "down": true
+    },
+    {
+      "time": 7.25,
+      "type": "sustain",
+      "channel": 1,
+      "down": false
+    }
+  ]
+}

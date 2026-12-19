@@ -1,0 +1,47 @@
+{
+  "lighting": "diffuse-direct-indirect,ao",
+  "pageSize": 1024,
+  "phases": 5,
+  "parts": 18,
+  "samplesPerPhase": 64,
+  "aoSamplesPerPhase": 42,
+  "distance": 0.06400000303983688,
+  "percentiles": {
+    "ao": [
+      0.0,
+      0.649388,
+      0.959323
+    ],
+    "irradiance": [
+      0.0,
+      0.021755,
+      0.108658
+    ],
+    "visibility": [
+      0.024701,
+      0.414165,
+      0.753295
+    ]
+  },
+  "probes": [
+    {
+      "name": "left_drive",
+      "position": [
+        -0.956,
+        1.1150935,
+        -1.3779209
+      ],
+      "width": 256
+    },
+    {
+      "name": "right_drive",
+      "position": [
+        0.956,
+        1.1150935,
+        -1.3779209
+      ],
+      "width": 256
+    }
+  ],
+  "probeSamples": 80
+}
